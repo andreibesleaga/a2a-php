@@ -6,6 +6,23 @@ versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+### Security
+- Lock file only: nesbot/carbon 3.17.0, monolog 3.14.0 and guzzle 8.8.1, after published advisories.
+
+### Changed
+- Dependency updates (Dependabot): phpstan.
+
+## [0.9.9-beta] — 2026-11-24
+
+### Changed
+- Dependency updates (Dependabot): guzzle, phpstan, ramsey/uuid.
+
+## [0.9.8-beta] — 2026-11-13
+
+### Changed
+- Dated headings for 0.9.5, 0.9.6 and 0.9.7-beta in this file.
+- Dependency updates (Dependabot): phpstan.
+
 ## [0.9.7-beta] — 2026-10-29
 
 ### Added
@@ -97,7 +114,9 @@ versioning: [SemVer](https://semver.org/).
 Earlier tags (v0.1.0-beta, 2025-07-10 … v0.9.0-beta, 2025-10-07) predate this file; see the
 GitHub releases.
 
-[Unreleased]: https://github.com/andreibesleaga/a2a-php/compare/v0.9.7-beta...HEAD
+[Unreleased]: https://github.com/andreibesleaga/a2a-php/compare/v0.9.9-beta...HEAD
+[0.9.9-beta]: https://github.com/andreibesleaga/a2a-php/compare/v0.9.8-beta...v0.9.9-beta
+[0.9.8-beta]: https://github.com/andreibesleaga/a2a-php/compare/v0.9.7-beta...v0.9.8-beta
 [0.9.7-beta]: https://github.com/andreibesleaga/a2a-php/compare/v0.9.6-beta...v0.9.7-beta
 [0.9.6-beta]: https://github.com/andreibesleaga/a2a-php/compare/v0.9.5-beta...v0.9.6-beta
 [0.9.5-beta]: https://github.com/andreibesleaga/a2a-php/compare/v0.9.0-beta...v0.9.5-beta

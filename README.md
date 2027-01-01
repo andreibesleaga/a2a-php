@@ -197,7 +197,7 @@ Architecture and diagrams: `ARCHITECTURE.md`. Short guide for contributors and
 coding agents: `AGENTS.md`. Security policy: `SECURITY.md`. Release history:
 `CHANGELOG.md`.
 
-Related: [agentic-ai-php](https://github.com/andreibesleaga/agentic-ai-php), the PHP port of the companion code of the book *Agentic AI Architectures: Multi-Agent System Patterns with TypeScript* by Andrei N. Besleaga (Wiley; publication planned for 2026; https://agenticaiarchitectures.com), uses this SDK in its Agent2Agent example.
+Related: [agentic-ai-php](https://github.com/andreibesleaga/agentic-ai-php), the PHP port of the companion code of the book *Agentic AI Architectures: Multi-Agent System Patterns with TypeScript* by Andrei N. Besleaga (Wiley, First Edition; https://agenticaiarchitectures.com), uses this SDK in its Agent2Agent example.
 
 ## Contributing
 
